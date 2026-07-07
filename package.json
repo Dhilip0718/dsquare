@@ -1,0 +1,42 @@
+{
+  "name": "coco-landing",
+  "version": "1.0.0",
+  "description": "COCO - Smart Lunches for Little Explorers",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "start:server": "cd server && npm run dev",
+    "start:all": "npm run start:server & npm run start",
+    "build": "ng build",
+    "build:server": "cd server && npm run build",
+    "build:all": "npm run build && npm run build:server",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "install:all": "npm install && cd server && npm install"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/animations": "^17.3.0",
+    "@angular/common": "^17.3.0",
+    "@angular/compiler": "^17.3.0",
+    "@angular/core": "^17.3.0",
+    "@angular/forms": "^17.3.0",
+    "@angular/platform-browser": "^17.3.0",
+    "@angular/platform-browser-dynamic": "^17.3.0",
+    "@angular/router": "^17.3.0",
+    "lucide-angular": "^0.344.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.6.0",
+    "zone.js": "~0.14.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^17.3.0",
+    "@angular/cli": "^17.3.0",
+    "@angular/compiler-cli": "^17.3.0",
+    "@types/node": "^20.0.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3",
+    "typescript": "~5.4.0"
+  }
+}
